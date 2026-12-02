@@ -6,7 +6,7 @@
 <title>Алёна Прасолова · ИИ-помощник</title>
 <meta name="description" content="Презентации, памятки и документы за 1–2 дня. Заказ в MAX.">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://max.ru/se14170446_1_bot">
+<noscript><meta http-equiv="refresh" content="0; url=https://max.ru/se14170446_1_bot"></noscript>
 <link rel="canonical" href="https://max.ru/se14170446_1_bot">
 <style>
   :root { color-scheme: light dark; }
@@ -19,9 +19,14 @@
 <body>
 <main>
   <p>Открываю бота «Алёна Прасолова · ИИ-помощник» в MAX…</p>
-  <a class="btn" href="https://max.ru/se14170446_1_bot">Открыть в MAX</a>
+  <a class="btn" id="v-max" href="https://max.ru/se14170446_1_bot">Открыть в MAX</a>
   <small>Если не открылось само — нажмите кнопку. Нужно приложение MAX.</small>
 </main>
-<script>location.replace("https://max.ru/se14170446_1_bot" + location.search);</script>
+<script>
+  // 02.12.2026: метку входа (?start=prihod с визитки приходам) несём и в переход, и в кнопку — иначе священник попадает на общую витрину
+  var cel = "https://max.ru/se14170446_1_bot" + location.search;
+  document.getElementById("v-max").href = cel;
+  location.replace(cel);
+</script>
 </body>
 </html>
